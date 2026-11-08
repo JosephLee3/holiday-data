@@ -35,6 +35,8 @@ def check(base_url: str) -> None:
             validate.validate_jp(document)
         elif relative.startswith("cn/"):
             validate.validate_cn(document)
+        elif relative.startswith("sg/"):
+            validate.validate_sg(document)
         else:
             raise ValidationError(f"unexpected remote file: {relative}")
 
